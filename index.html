@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Parooligeneraator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Parooligeneraator</h1>
+
+    <label for="length">Pikkus: <strong id="length-val">16</strong></label>
+    <input type="range" id="length" min="4" max="64" value="16" />
+
+    <label
+      ><input type="checkbox" id="lowercase" checked /> Väiketähed (a–z)</label
+    >
+    <label
+      ><input type="checkbox" id="uppercase" checked /> Suurtähed (A–Z)</label
+    >
+    <label><input type="checkbox" id="numbers" checked /> Numbrid (0–9)</label>
+    <label
+      ><input type="checkbox" id="symbols" checked /> Sümbolid (!@#$)</label
+    >
+
+    <button onclick="generatePassword()">Genereeri</button>
+
+    <div id="result-box">
+      <p id="result"></p>
+      <p id="strength"></p>
+      <button onclick="copyPassword()">Kopeeri</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
